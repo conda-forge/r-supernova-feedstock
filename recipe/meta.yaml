@@ -3,7 +3,7 @@
 
 package:
   name: r-supernova
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: eaf91fa72c14b69a4cda6ad849d766b7fbea9623e731b5bef940ffbb5f8600da
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
