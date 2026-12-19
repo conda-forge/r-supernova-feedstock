@@ -1,18 +1,18 @@
-{% set version = "3.0.2" %}
+{% set version = "3.0.3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-supernova
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/supernova_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/supernova/supernova_{{ version }}.tar.gz
-  sha256: eaf91fa72c14b69a4cda6ad849d766b7fbea9623e731b5bef940ffbb5f8600da
+  sha256: 3acabb6e9996ceeec70b1e89e9ae191d7517dc34b4467723f935430be46228ea
 
 build:
-  number: 1
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
